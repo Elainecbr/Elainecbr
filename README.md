@@ -15,7 +15,7 @@ My projects combine software development, education, user experience and practic
 
 
 ---
-### 03 - PetFriendly-React -A React front-end application for the PetFriendly ecosystem, focusing on componentization, routing, usability, and code organization for academic assessment. https://github.com/Elainecbr/PetFriendly-React
+### 03 - PetFriendly-React -A React front-end application for the PetFriendly ecosystem, focusing on componentization, routing, usability, and code organization for academic assessment. [PetFriendly-React](https://github.com/Elainecbr/PetFriendly-React)
 <img width="787" height="456" alt="image" src="https://github.com/user-attachments/assets/632e67db-6f36-4ac4-9ade-fddec20efe3b" />
 
 ---
