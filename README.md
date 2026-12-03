@@ -9,6 +9,11 @@ My projects combine software development, education, user experience and practic
 
 ## Featured Projects
 
+### 03 - Academic MVP: Heart disease classification using Machine Learning (ML) [Academic MVP: Heart disease classification using Machine Learning (ML)](https://github.com/Elainecbr/mvp-predicao-cardiaca/tree/main)
+
+
+---
+
 ### 02 -  PetFriendly:
 - PetFriendly Dashboard: a web dashboard for finding pet-friendly places, integrating maps, routes, weather data and favorites.
 - PetFriendly API: a FastAPI backend connected to external services such as Google Places, Google Directions and OpenWeather.
