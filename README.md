@@ -2,7 +2,7 @@
 
 I am a Computer Scientist, Educational Robotics instructor, Web Developer and IT consultant with international experience in Brazil, Germany and Latin America.
 
-I am currently expanding my work in Full Stack Development, building projects with Python, Flask, FastAPI, SQLAlchemy, SQLite, REST APIs, OpenAPI/Swagger, HTML, CSS, JavaScript and Docker.
+I am currently expanding my work in Full Stack Development, Intelligent Software Systems Engineering, building projects with Python, Flask, FastAPI, SQLAlchemy, SQLite, REST APIs, OpenAPI/Swagger, HTML, CSS, JavaScript and Docker.
 
 My projects combine software development, education, user experience and practical problem-solving. I am especially interested in web applications, educational technology, robotics, artificial intelligence and digital transformation.
 
