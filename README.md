@@ -9,18 +9,18 @@ My projects combine software development, education, user experience and practic
 
 ## Featured Projects
 
-### 04 - Academic MVP: Heart disease classification using Machine Learning (ML) [Academic MVP: Heart disease classification using Machine Learning (ML)](https://github.com/Elainecbr/mvp-predicao-cardiaca/tree/main)
+### 05 - Academic MVP: Heart disease classification using Machine Learning (ML) [Academic MVP: Heart disease classification using Machine Learning (ML)](https://github.com/Elainecbr/mvp-predicao-cardiaca/tree/main)
 
 <img width="301" height="230" alt="image" src="https://github.com/user-attachments/assets/a2b181a5-1564-45e1-b0e1-409d33573a6a" />
 
 
 ---
-### 03 - PetFriendly-React -A React front-end application for the PetFriendly ecosystem, focusing on componentization, routing, usability, and code organization for academic assessment. [PetFriendly-React](https://github.com/Elainecbr/PetFriendly-React)
+### 04 - PetFriendly-React -A React front-end application for the PetFriendly ecosystem, focusing on componentization, routing, usability, and code organization for academic assessment. [PetFriendly-React](https://github.com/Elainecbr/PetFriendly-React)
 <img width="787" height="456" alt="image" src="https://github.com/user-attachments/assets/632e67db-6f36-4ac4-9ade-fddec20efe3b" />
 
 ---
 
-### 02 -  PetFriendly:
+### 03 -  PetFriendly:
 - PetFriendly Dashboard: a web dashboard for finding pet-friendly places, integrating maps, routes, weather data and favorites.
 - PetFriendly API: a FastAPI backend connected to external services such as Google Places, Google Directions and OpenWeather.
   
@@ -31,15 +31,23 @@ My projects combine software development, education, user experience and practic
 
 ---
 
-###  01 - Pet Web:
+###  02 - Pet Web:
 - a full stack application for registering users and dogs, with breed-based information and personalized care tips.
 
   
   <img width="459" height="616" alt="grafik" src="https://github.com/user-attachments/assets/5613bc03-98b3-4cfb-887f-3a4081dfb461" />
 
 -----
+### 01 - Projeto acadêmico | PUC-Rio
+Teste seus reflexos no Whac-A-Mole.
+
+<img width="625" height="327" alt="image" src="https://github.com/user-attachments/assets/53654d78-59a5-46ba-9469-735b5ed66d43" />
 
 
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/292e900c-6f53-493e-aef1-1ce6efcf3cb6" />
+
+
+-----
 | Project | Description | Technologies |
 |---|---|---|
 | [PetFriendly Dashboard](https://github.com/Elainecbr/petfriendly-dashboard) | Frontend dashboard for finding pet-friendly places with maps, filters, routes, weather and favorites. | HTML, CSS, JavaScript, Google Maps API |
